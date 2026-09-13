@@ -496,10 +496,12 @@
                             <h4>Frameworks & Libraries</h4>
                             <div class="skill-tags">
                                 <span class="skill-tag">Svelte</span>
+                                <span class="skill-tag">Avalonia</span>
                                 <span class="skill-tag">Spring Boot</span>
-                                <span class="skill-tag">Pandas</span>
+                                <span class="skill-tag">Pandas/Polars</span>
                                 <span class="skill-tag">Openpyxl</span>
                                 <span class="skill-tag">Matplotlib/Seaborn</span>
+                                <span class="skill-tag">gRPC</span>
                             </div>
                         </div>
                         
@@ -519,6 +521,7 @@
                             <div class="skill-tags">
                                 <span class="skill-tag">PostgreSQL</span>
                                 <span class="skill-tag">MySQL</span>
+                                <span class="skill-tag">MS SQL</span>
                             </div>
                         </div>
                     </div>
@@ -558,8 +561,11 @@
                         <p class="date-location">Apr 2026 - Present</p>
                         <ul class="achievements">
                             <li>Assisted in building ETL pipelines for data processing and storage, supporting reliable and scalable data workflows.</li>
-                            <li>Assisted in sunsetting a legacy system and its SQL Server database, coordinating a smooth transition away from outdated infrastructure.</li>
-                            <li>Created migration pipelines to move data from the legacy system and database to the new system and database.</li>
+                            <li>Led the sunsetting of a legacy system and its SQL Server database, designing and executing migration scripts and procedures that achieved
+                                <b><u>zero data loss</u></b> during the transition to the new system.</li>
+                            <li>Translated all stored procedures from MS SQL to PostgreSQL, optimizing them for improved speed and efficiency as part of the migration.</li>
+                            <li>Building automated data cleaning pipelines that improved processing speed and efficiency, with an integrated reporting system that analyzes raw data
+                                for issues and anomalies, generating reports that surface data quality problems earlier in the pipeline.</li>
                         </ul>
                     </div>
 
@@ -569,12 +575,10 @@
                         <p class="date-location">Aug 2024 - Present • George, Western Cape</p>
                         <ul class="achievements">
                             <li>Developed Python transformation scripts to automate manual data processing, improving data quality, consistency, and workflow efficiency.</li>
-                            <li>Designed, implemented, and hosted a robust internal technology stack to improve team efficiency and scalability. (Details under key projects section)</li>
-                            <li>Mentored and trained new junior team members, enhancing overall team capability and knowledge sharing.</li>
-                            <li>Developed a web-based report generation tool using Svelte, Spring Boot, Flask, and PostgreSQL, cutting report time by <b><u>90%</u></b> (from between 45m - 1h 15m to under 5m) 
-                                and modernizing legacy processes. (Currently in production)</li>
+                            <li>Developed a web-based report generation tool using Svelte, Spring Boot, Flask, and PostgreSQL, cutting report time
+                                and modernizing legacy processes.</li>
                             <li>Developed an API integration system to connect with the client's source system, enabling automated, scheduled data extraction and reducing manual
-                                 data collection time by over <b><u>80%</u></b>.</li>
+                                 data collection time.</li>
                         </ul>
                     </div>
                     
@@ -607,11 +611,11 @@
                     </div>
                     
                     <div class="project-item">
-                        <h3 class="project-title">Local Cluster Engine</h3>
-                        <p class="tech-stack">C, C++, CMake, Linux</p>
-                        <p>Developing a real-time rendering engine from scratch using C++ and modern OpenGL, leveraging GLFW for window management, GLAD for OpenGL loading, 
-                            and ImGui for in-engine debugging tools and UI. Currently focusing on building an efficient rendering pipeline and core engine architecture, with 
-                            planned extensions for advanced features such as physics simulation and real-time scene management.</p>
+                        <h3 class="project-title">BoilerHouse Data Platform</h3>
+                        <p class="tech-stack">NiFi, Spark, Airflow, Iceberg, Ozone, Trino, PostgreSQL, Superset, Keycloak</p>
+                        <p>Designing and building a modular, reproducible lakehouse-based data platform covering ingestion, processing, orchestration, querying, and secure access.
+                            Architecting a decoupled, plane-based system with NiFi handling ingestion into a Bronze layer, Spark performing medallion-pattern transformations (Bronze → Silver → Gold)
+                            orchestrated by Airflow, and Trino providing distributed SQL access to Iceberg tables for consumption via Superset and custom APIs, with Keycloak centralizing authentication across services.</p>
                     </div>
                 </section>
 
